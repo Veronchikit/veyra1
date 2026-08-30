@@ -1,0 +1,315 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Mono&family=Manrope:wght@400;500;600;700&family=Cormorant+Garamond:wght@500;600;700&display=swap" rel="stylesheet">
+    <title>Veyra</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="wrapper">
+        <div class="wrapper__container">
+            <header>
+                <div class="header__logo">
+                    <h1>Veyra</h1>
+                </div>
+                <div class="header__menu">
+                    <ul class="items">
+                        <li class="list">Як працює</li>
+                        <li class="list">Для професіоналів</li>
+                        <li class="list">Особливості</li>
+                        <li class="list">Ціна</li>
+                    </ul>
+                </div>
+                <div class="header__button">
+                    <button class="btn" id="loginBtn">Увійти</button>
+                   
+                </div>
+                <div class="login-menu" id="loginMenu">  
+                    <p class="login-menu__title">Увійти як</p> 
+                    <button class="login-option">
+                        <div class="login-option__text">
+                            <span >Спеціаліст</span>
+                     
+                        <p>Керувати своєю справою</p>
+                       
+                        </div>
+                       
+                    </button>
+                    <button class="login-option">
+                        <div class="login-option__text">
+                            <span>Клієнт</span>
+                            
+                             <p>Бронювати та замовляти</p>
+                           
+                        </div>
+                       
+                     </button>
+                    
+                </div>
+                <div class="mobile-menu" id="mobileMenu">
+                    <ul class="mobile-menu__items">
+                        <li class="des">Як працює</li>
+                        <li class="des">Для професіоналів</li>
+                        <li class="des">Особливості</li>
+                        <li class="des">Ціна</li>
+                    </ul>
+                
+                    <button class="mobile-login-btn" id="mobileLoginBtn">Увійти</button>
+                   
+                </div>
+                <button class="burger" id="burgerBtn">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </header>
+            <main>
+
+                <div class="main-block">
+            
+                    <div class="main-block__title">
+                        <p>Універсальна платформа для бронювання</p>
+            
+                        <h2>Ваш час</h2>
+                        <h2>Ваш простір</h2>
+                        <h2 class="another">Ваш бізнес</h2>
+                    </div>
+            
+            
+                    <div class="main-block__text">
+                        <p>
+                            <span style="font-size: large;">VEYRA</span>
+                            допомагає незалежним фахівцям приймати бронювання,
+                            демонструвати свої роботи та керувати графіком
+                            в одному зручному й естетичному просторі.
+                        </p>
+                    </div>
+            
+            
+                    <div class="main-block__buttons">
+                        <button class="btn1">
+                            Створити свою сторінку
+                        </button>
+            
+                        <button class="btn2">
+                            Переглянути спеціалістів
+                        </button>
+                    </div>
+            
+            
+                    <!-- CALENDAR -->
+                    <div class="main-block__calendar">
+            
+                        <div class="calendar-header">
+            
+                            <button class="calendar__arrov" id="prevMonth">
+                                ←
+                            </button>
+            
+                            <div class="calendar__month">
+                                <span id="monthName">Серпень</span>
+                                <span id="year">2026</span>
+                            </div>
+            
+                            <button class="calendar__arrov" id="nextMonth">
+                                →
+                            </button>
+            
+                        </div>
+            
+            
+                        <div class="calendar__weekdays">
+                            <span>Пн</span>
+                            <span>Вт</span>
+                            <span>Ср</span>
+                            <span>Чт</span>
+                            <span>Пт</span>
+                            <span>Сб</span>
+                            <span>Нд</span>
+                        </div>
+            
+            
+                        <div class="calendar__days" id="calendarDays">
+                        </div>
+            
+            
+                        <div class="calendar-legend">
+            
+                            <div class="legend__item">
+                                <span class="legend-dot available"></span>
+                                <p>Вільно</p>
+                            </div>
+            
+                            <div class="legend__item">
+                                <span class="legend-dot busy"></span>
+                                <p>Зайнято</p>
+                            </div>
+            
+                        </div>
+            
+                    </div>
+            
+            
+                    <!-- STATISTICS -->
+                    <div class="main-block__numbers">
+            
+                        <div class="blocks">
+                            <h2>0</h2>
+                            <p>Спеціалістів</p>
+                        </div>
+            
+                        <div class="blocks">
+                            <h2>0</h2>
+                            <p>Бронювання оформлено</p>
+                        </div>
+            
+                        <div class="blocks">
+                            <h2>0%</h2>
+                            <p>Задоволення</p>
+                        </div>
+            
+                    </div>
+            
+                </div>
+   
+                <div class="main__profesional">
+            
+                    <div class="profesional__text">
+                        <h4>Довіра професіоналів</h4>
+                        <p>Кондитори</p>
+                        <p>Фотографи</p>
+                        <p>Репетитори</p>
+                        <p>Тренери</p>
+                        <p>Художники</p>
+                    </div>
+            
+                </div>
+
+                <div class="main__profession">
+                    <div class="profession__text">
+                        <h4>Підходить для всіх</h4>
+                        <h2>Одна платформа — для будь-якої професії</h2>
+                        <p>
+                            Чи то ви печете торти, фотографуєте портрети, викладаєте мови
+                            або тренуєте клієнтів — VEYRA чудово підходить для вашого роду діяльності
+                        </p>
+                    </div>
+                
+                    <div class="profession__carts">
+                
+                     <div class="at__all">
+                        <a class="block" href="">
+                            <div class="carts">
+                                <h2>🎂</h2>
+                                <h3>Кондитори</h3>
+                                <p>Торти & десерти</p>
+                            </div>
+                        </a>
+                
+                        <a class="block" href="">
+                            <div class="carts">
+                                <h2>📸</h2>
+                                <h3>Фотографи</h3>
+                                <p>Портрети & святкування</p>
+                            </div>
+                        </a>
+                
+                        <a class="block" href="">
+                            <div class="carts">
+                                <h2>📚</h2>
+                                <h3>Репетитори</h3>
+                                <p>Викладання мов & наук</p>
+                            </div>
+                        </a>
+                
+                        <a class="block" href="">
+                            <div class="carts">
+                                <h2>🏋️‍♂️</h2>
+                                <h3>Тренери</h3>
+                                <p>Тренування & спорт</p>
+                            </div>
+                        </a>
+                
+                        <a class="block" href="">
+                            <div class="carts">
+                                <h2>🎨</h2>
+                                <h3>Художники</h3>
+                                <p>Малювання & дизайн</p>
+                            </div>
+                        </a>
+                
+                        <a class="block" href="">
+                            <div class="carts">
+                                <h2>💇‍♀️</h2>
+                                <h3>Парикмахери</h3>
+                                <p>Стрижки & догляд</p>
+                            </div>
+                        </a>
+                
+                        <a class="block" href="">
+                            <div class="carts">
+                                <h2>💅</h2>
+                                <h3>Догляд</h3>
+                                <p>Волосся & макіяж</p>
+                            </div>
+                        </a>
+                
+                        <a class="block" href="">
+                            <div class="carts">
+                                <h2>✦</h2>
+                                <h3>інше</h3>
+                                <p>інші послуги</p>
+                            </div>
+                        </a>
+                     </div>
+                
+                    </div>
+                </div>
+               <div class="main__specialist">
+                <div class="specialist__img">
+                    <img src="/img//specialist.jpg" alt="img">
+                </div>
+                <div class="specialist__bloks">
+                     <div class="specialist__text">
+                    <p> Для спеціалістів</p>
+                    <h1>Керуйте своїм бізнесом
+в одному зручному й естетичному просторі</h1>
+                </div>
+                <div class="specialist__section">
+                    <div class="section__item">
+                        <span>1</span>
+                        <h4>Створіть свою професійну сторінку</h4>
+                        <p>Налаштуйте профіль, додайте перелік послуг, продемонструйте портфоліо та опублікуйте сторінку за лічені хвилини</p>
+                    </div>
+                    <div class="section__item">
+                        <span>2</span>
+                        <h4>Керуйте бронюваннями та графіком</h4>
+                        <p>Клієнти бронюють послуги безпосередньо у вас. Ви самі керуєте своїм календарем, часовими слотами та цінами</p>
+                    </div>
+                    <div class="section__item">
+                        <span>3</span>
+                        <h4>Розширюйте клієнтську базу</h4>
+                        <p>Спілкуйтеся з клієнтами, відстежуйте повторні замовлення та зміцнюйте свою репутацію завдяки відгукам</p>
+                    </div>
+                </div>
+                <div class="speacialist__button">
+                    <button class="btn1">
+                        Почати безкоштовно →
+                    </button>
+                </div>
+                </div>
+               
+               </div>
+            
+            </main>
+            <footer></footer>
+        </div>
+    </div>
+    <script src="js/script.js"></script>
+</body>
+</html>

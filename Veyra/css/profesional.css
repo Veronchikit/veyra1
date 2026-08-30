@@ -1,0 +1,211 @@
+.main__profesional {
+    width: 100%;
+    padding: 30px 60px 80px;
+}
+
+.profesional__text {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 80px;
+    text-align: center;
+    padding: 25px 0;
+    position: relative;
+}
+
+.profesional__text h4 { 
+    margin: 0; color: #9A969F;
+     font-family: 'Manrope', sans-serif;
+      font-size: 16px; 
+    font-weight: 600; 
+}
+
+.profesional__text p { 
+    margin: 0;
+     color: #929292;
+      font-family: 'Manrope', sans-serif; 
+      font-size: 13px; 
+    }
+
+.profesional__text::before,
+.profesional__text::after {
+    content: "";
+    position: absolute;
+    left: -60px;
+    right: -60px;
+    height: 1px;
+    background-color: #d4d4d4;
+}
+
+.profesional__text::before {
+    top: 0;
+}
+
+.profesional__text::after {
+    bottom: 0;
+}
+
+@media (max-width: 1040px){
+    .profesional__text {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 60px;
+        text-align: center;
+        padding: 25px 0;
+        position: relative;
+    }
+
+    .profesional__text h4 { 
+        margin: 0; 
+        color: #9A969F;
+         font-family: 'Manrope', sans-serif;
+          font-size: 13px; 
+        font-weight: 600; 
+    }
+}
+
+@media (max-width: 900px){
+
+    .main__profesional{
+        padding: 10px 50px 70px;
+    }
+
+    .profesional__text {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 40px;
+        text-align: center;
+        padding: 25px 0;
+        position: relative;
+    }
+
+    .profesional__text h4 { 
+        margin: 0; 
+        color: #9A969F;
+         font-family: 'Manrope', sans-serif;
+          font-size: 13px; 
+        font-weight: 600; 
+    }
+
+    .profesional__text p { 
+        margin: 0;
+         color: #929292;
+          font-family: 'Manrope', sans-serif; 
+          font-size: 11px; 
+        }
+}
+
+@media (max-width: 745px){
+    .profesional__text {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 30px;
+        text-align: center;
+        padding: 25px 0;
+        position: relative;
+    }
+
+    .profesional__text h4 { 
+        margin: 0; 
+        color: #9A969F;
+         font-family: 'Manrope', sans-serif;
+          font-size: 12px; 
+        font-weight: 600; 
+    }
+
+    .profesional__text p { 
+        margin: 0;
+         color: #929292;
+          font-family: 'Manrope', sans-serif; 
+          font-size: 11px; 
+        }
+}
+
+@media (max-width: 600px){
+    .profesional__text {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 20px;
+        text-align: center;
+        padding: 25px 0;
+        position: relative;
+    }
+
+    .profesional__text h4 { 
+        margin: 0; 
+        color: #9A969F;
+         font-family: 'Manrope', sans-serif;
+          font-size: 11px; 
+        font-weight: 600; 
+    }
+
+    .profesional__text p { 
+        margin: 0;
+         color: #929292;
+          font-family: 'Manrope', sans-serif; 
+          font-size: 10px; 
+        }
+}
+
+@media (max-width: 480px){
+
+    .main__profesional{
+        padding: 0px 50px 70px;
+    }
+
+    .profesional__text {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        text-align: center;
+        padding: 25px 0;
+        position: relative;
+    }
+
+    .profesional__text h4 { 
+        margin: 0; 
+        color: #9A969F;
+         font-family: 'Manrope', sans-serif;
+          font-size: 10px; 
+        font-weight: 600; 
+    }
+
+    .profesional__text p { 
+        margin: 0;
+         color: #929292;
+          font-family: 'Manrope', sans-serif; 
+          font-size: 9px; 
+        }
+}
+
+@media (max-width: 390px){
+    .profesional__text {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap: 10px;
+        text-align: center;
+        padding: 25px 0;
+        position: relative;
+    }
+
+    .profesional__text h4 { 
+        margin: 0; 
+        color: #9A969F;
+         font-family: 'Manrope', sans-serif;
+          font-size: 9px; 
+        font-weight: 600; 
+    }
+
+    .profesional__text p { 
+        margin: 0;
+         color: #929292;
+          font-family: 'Manrope', sans-serif; 
+          font-size: 8px; 
+        }
+}
